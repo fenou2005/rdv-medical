@@ -1,0 +1,2 @@
+Photos facultatives : hopital.jpg (connexion) et medecin.jpg (inscription).
+Sans ces fichiers, une illustration est affichee.

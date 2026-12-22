@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Charte graphique MediCare : modifier ici pour changer toute l'application */
+:root {
+  --marine: #0B2D6B;
+  --marine-clair: #12408f;
+  --bleu: #0D6EFD;
+  --cyan: #00C6FB;
+  --vert: #22C55E;
+  --vert-fonce: #15803d;
+  --orange: #F59E0B;
+  --orange-fonce: #b45309;
+  --rouge: #EF4444;
+  --fond: #F4F7FC;
+  --blanc: #FFFFFF;
+  --tint-bleu: #d5e7fe;
+  --tint-vert: #dcf8e6;
+  --tint-violet: #e7e0fe;
+  --tint-orange: #fdecd0;
+  --tint-info: #e0eafb;
+  --police-titres: 'Poppins', sans-serif;
+  --police-texte: 'Roboto', sans-serif;
+  --rayon: 16px;
+  --ombre: 0 4px 16px rgba(13, 110, 253, .08);
+}
+
+body { font-family: var(--police-texte); background: var(--fond); }
+h1, h2, h3, button, aside, nav { font-family: var(--police-titres); }

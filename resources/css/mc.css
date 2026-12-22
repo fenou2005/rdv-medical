@@ -1,0 +1,5 @@
+.mc input:not([type='checkbox']):not([type='file']), .mc select, .mc textarea {
+  border: 1px solid #d5def0; border-radius: 12px; padding: 10px 12px; background: #fff; width: 100%;
+}
+.mc form.grid, .mc .carte { background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 4px 16px rgba(23, 64, 201, .08); }
+.mc button.bg-[var(--bleu)] { border-radius: 12px; font-weight: 600; }
